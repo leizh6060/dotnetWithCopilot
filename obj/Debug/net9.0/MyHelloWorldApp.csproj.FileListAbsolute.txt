@@ -1,0 +1,14 @@
+C:\Users\leizh\dotnettest\MyHelloWorldApp\bin\Debug\net9.0\MyHelloWorldApp.exe
+C:\Users\leizh\dotnettest\MyHelloWorldApp\bin\Debug\net9.0\MyHelloWorldApp.deps.json
+C:\Users\leizh\dotnettest\MyHelloWorldApp\bin\Debug\net9.0\MyHelloWorldApp.runtimeconfig.json
+C:\Users\leizh\dotnettest\MyHelloWorldApp\bin\Debug\net9.0\MyHelloWorldApp.dll
+C:\Users\leizh\dotnettest\MyHelloWorldApp\bin\Debug\net9.0\MyHelloWorldApp.pdb
+C:\Users\leizh\dotnettest\MyHelloWorldApp\obj\Debug\net9.0\MyHelloWorldApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leizh\dotnettest\MyHelloWorldApp\obj\Debug\net9.0\MyHelloWorldApp.AssemblyInfoInputs.cache
+C:\Users\leizh\dotnettest\MyHelloWorldApp\obj\Debug\net9.0\MyHelloWorldApp.AssemblyInfo.cs
+C:\Users\leizh\dotnettest\MyHelloWorldApp\obj\Debug\net9.0\MyHelloWorldApp.csproj.CoreCompileInputs.cache
+C:\Users\leizh\dotnettest\MyHelloWorldApp\obj\Debug\net9.0\MyHelloWorldApp.dll
+C:\Users\leizh\dotnettest\MyHelloWorldApp\obj\Debug\net9.0\refint\MyHelloWorldApp.dll
+C:\Users\leizh\dotnettest\MyHelloWorldApp\obj\Debug\net9.0\MyHelloWorldApp.pdb
+C:\Users\leizh\dotnettest\MyHelloWorldApp\obj\Debug\net9.0\MyHelloWorldApp.genruntimeconfig.cache
+C:\Users\leizh\dotnettest\MyHelloWorldApp\obj\Debug\net9.0\ref\MyHelloWorldApp.dll
